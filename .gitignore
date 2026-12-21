@@ -1,0 +1,15 @@
+# ARA 3001 — Storyteller (local-first static page; nothing to build)
+node_modules/
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+coverage/
+dist/
+# Personal dream-tale exports must never be committed
+*.dream-export.json
+dream-tales*.json
